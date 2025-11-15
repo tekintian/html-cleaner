@@ -1,0 +1,31 @@
+# Dependencies
+/vendor/
+
+# Composer
+composer.lock
+
+# IDE
+.idea/
+.phpstorm.meta.php
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+
+# Build artifacts
+/build/
+
+# Environment files
+.env
+.env.local
+
+# Test output
+/tests/output/
