@@ -37,7 +37,7 @@ class HtmlCleaner
      */
     private static function debug($message)
     {
-        if (self::isDebugEnabled()) {
+        if (php_sapi_name() === 'cli' && self::isDebugEnabled()) {
             echo $message . "\n";
         }
     }
